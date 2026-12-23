@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0
+## 1.0.0 — 2026-12-23
 
 - FAQ entries as a post type under the WooCommerce menu, shown on all products, selected products or selected product categories.
 - "FAQ" tab on product pages, using `details`/`summary` elements.
