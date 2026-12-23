@@ -1,0 +1,173 @@
+# Copyright (C) 2026 MEG Venture
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MEG Product FAQ for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/meg-product-faq\n"
+"Last-Translator: MEG Venture\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-23T22:10:11+03:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: meg-product-faq\n"
+"Language: pt_PT\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+#: meg-product-faq.php
+msgid "MEG Product FAQ for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: meg-product-faq.php
+msgid "Adds an FAQ tab with questions and answers to product pages, for all products, selected products or product categories."
+msgstr "Adiciona um separador Perguntas frequentes com perguntas e respostas às páginas de produto, para todos os produtos, produtos selecionados ou categorias de produtos."
+
+#. Author of the plugin
+#: meg-product-faq.php
+msgid "MEG Venture"
+msgstr ""
+
+#. Author URI of the plugin
+#: meg-product-faq.php
+msgid "https://megventure.com"
+msgstr ""
+
+#: includes/class-meta-box.php:33
+#: includes/class-meta-box.php:69
+msgid "Show this entry on"
+msgstr "Mostrar esta entrada em"
+
+#: includes/class-meta-box.php:62
+msgid "All products"
+msgstr "Todos os produtos"
+
+#: includes/class-meta-box.php:63
+msgid "Selected products"
+msgstr "Produtos selecionados"
+
+#: includes/class-meta-box.php:64
+msgid "Selected product categories"
+msgstr "Categorias de produtos selecionadas"
+
+#: includes/class-meta-box.php:85
+msgid "Products"
+msgstr "Produtos"
+
+#: includes/class-meta-box.php:87
+msgid "Search for a product…"
+msgstr "Pesquisar um produto…"
+
+#: includes/class-meta-box.php:106
+msgid "Product categories"
+msgstr "Categorias de produtos"
+
+#: includes/class-meta-box.php:108
+msgid "Choose categories…"
+msgstr "Escolher categorias…"
+
+#: includes/class-meta-box.php:129
+msgid "Only the field that matches the choice above is used. Subcategories are not included automatically; select each one. Lower \"Order\" values appear first."
+msgstr "Só é usado o campo correspondente à escolha acima. As subcategorias não são incluídas automaticamente; selecione cada uma. Os valores de \"Ordem\" mais baixos aparecem primeiro."
+
+#: includes/class-plugin.php:76
+msgid "MEG Product FAQ for WooCommerce needs WooCommerce to be installed and active."
+msgstr "O MEG Product FAQ for WooCommerce requer que o WooCommerce esteja instalado e ativo."
+
+#: includes/class-post-type.php:37
+#: includes/class-post-type.php:39
+#: includes/class-post-type.php:40
+msgid "Product FAQs"
+msgstr "Perguntas frequentes de produtos"
+
+#: includes/class-post-type.php:38
+#: includes/class-settings.php:35
+#: includes/class-settings.php:54
+msgid "Product FAQ"
+msgstr "Perguntas frequentes de produto"
+
+#: includes/class-post-type.php:41
+#: includes/class-post-type.php:42
+msgid "Add FAQ entry"
+msgstr "Adicionar pergunta frequente"
+
+#: includes/class-post-type.php:43
+msgid "Edit FAQ entry"
+msgstr "Editar pergunta frequente"
+
+#: includes/class-post-type.php:44
+msgid "New FAQ entry"
+msgstr "Nova pergunta frequente"
+
+#: includes/class-post-type.php:45
+msgid "Search FAQ entries"
+msgstr "Pesquisar perguntas frequentes"
+
+#: includes/class-post-type.php:46
+msgid "No FAQ entries found."
+msgstr "Não foram encontradas perguntas frequentes."
+
+#: includes/class-post-type.php:47
+msgid "No FAQ entries found in Trash."
+msgstr "Não foram encontradas perguntas frequentes no lixo."
+
+#: includes/class-post-type.php:84
+msgid "Enter the question"
+msgstr "Introduza a pergunta"
+
+#: includes/class-product-tab.php:30
+#: includes/class-settings.php:65
+msgid "FAQ"
+msgstr "Perguntas frequentes"
+
+#: includes/class-settings.php:56
+msgid "Add questions and answers under WooCommerce > Product FAQs. To list them on any page, use the [megv_faq] shortcode."
+msgstr "Adicione perguntas e respostas em WooCommerce > Perguntas frequentes de produtos. Para as listar em qualquer página, use o shortcode [megv_faq]."
+
+#: includes/class-settings.php:60
+msgid "Tab title"
+msgstr "Título do separador"
+
+#: includes/class-settings.php:61
+msgid "Leave empty to use \"FAQ\"."
+msgstr "Deixe vazio para usar \"Perguntas frequentes\"."
+
+#: includes/class-settings.php:68
+msgid "Tab priority"
+msgstr "Prioridade do separador"
+
+#: includes/class-settings.php:69
+msgid "Lower numbers come first. WooCommerce uses 10 for Description, 20 for Additional information and 30 for Reviews."
+msgstr "Os números mais baixos aparecem primeiro. O WooCommerce usa 10 para Descrição, 20 para Informações adicionais e 30 para Avaliações."
+
+#: includes/class-settings.php:79
+msgid "First question"
+msgstr "Primeira pergunta"
+
+#: includes/class-settings.php:80
+msgid "Show the first answer open"
+msgstr "Mostrar a primeira resposta aberta"
+
+#: includes/class-settings.php:86
+msgid "Structured data"
+msgstr "Dados estruturados"
+
+#: includes/class-settings.php:87
+msgid "Output FAQPage JSON-LD for the listed questions"
+msgstr "Gerar JSON-LD FAQPage para as perguntas listadas"
+
+#: includes/class-settings.php:93
+msgid "Uninstall"
+msgstr "Desinstalar"
+
+#: includes/class-settings.php:94
+msgid "Delete all FAQ entries when the plugin is deleted"
+msgstr "Eliminar todas as perguntas frequentes quando o plugin for eliminado"
+
+#: includes/class-settings.php:118
+msgid "Settings"
+msgstr "Definições"
+

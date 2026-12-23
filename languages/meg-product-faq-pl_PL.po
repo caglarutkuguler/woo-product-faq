@@ -1,0 +1,173 @@
+# Copyright (C) 2026 MEG Venture
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MEG Product FAQ for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/meg-product-faq\n"
+"Last-Translator: MEG Venture\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-23T22:10:11+03:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: meg-product-faq\n"
+"Language: pl_PL\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#. Plugin Name of the plugin
+#: meg-product-faq.php
+msgid "MEG Product FAQ for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: meg-product-faq.php
+msgid "Adds an FAQ tab with questions and answers to product pages, for all products, selected products or product categories."
+msgstr "Dodaje kartę FAQ z pytaniami i odpowiedziami na stronach produktów — dla wszystkich produktów, wybranych produktów lub kategorii produktów."
+
+#. Author of the plugin
+#: meg-product-faq.php
+msgid "MEG Venture"
+msgstr ""
+
+#. Author URI of the plugin
+#: meg-product-faq.php
+msgid "https://megventure.com"
+msgstr ""
+
+#: includes/class-meta-box.php:33
+#: includes/class-meta-box.php:69
+msgid "Show this entry on"
+msgstr "Pokaż ten wpis na"
+
+#: includes/class-meta-box.php:62
+msgid "All products"
+msgstr "Wszystkie produkty"
+
+#: includes/class-meta-box.php:63
+msgid "Selected products"
+msgstr "Wybrane produkty"
+
+#: includes/class-meta-box.php:64
+msgid "Selected product categories"
+msgstr "Wybrane kategorie produktów"
+
+#: includes/class-meta-box.php:85
+msgid "Products"
+msgstr "Produkty"
+
+#: includes/class-meta-box.php:87
+msgid "Search for a product…"
+msgstr "Szukaj produktu…"
+
+#: includes/class-meta-box.php:106
+msgid "Product categories"
+msgstr "Kategorie produktów"
+
+#: includes/class-meta-box.php:108
+msgid "Choose categories…"
+msgstr "Wybierz kategorie…"
+
+#: includes/class-meta-box.php:129
+msgid "Only the field that matches the choice above is used. Subcategories are not included automatically; select each one. Lower \"Order\" values appear first."
+msgstr "Używane jest tylko pole odpowiadające powyższemu wyborowi. Podkategorie nie są dołączane automatycznie; wybierz każdą z osobna. Niższe wartości pola \"Kolejność\" pojawiają się wcześniej."
+
+#: includes/class-plugin.php:76
+msgid "MEG Product FAQ for WooCommerce needs WooCommerce to be installed and active."
+msgstr "Wtyczka MEG Product FAQ for WooCommerce wymaga zainstalowanej i aktywnej wtyczki WooCommerce."
+
+#: includes/class-post-type.php:37
+#: includes/class-post-type.php:39
+#: includes/class-post-type.php:40
+msgid "Product FAQs"
+msgstr "FAQ produktów"
+
+#: includes/class-post-type.php:38
+#: includes/class-settings.php:35
+#: includes/class-settings.php:54
+msgid "Product FAQ"
+msgstr "FAQ produktu"
+
+#: includes/class-post-type.php:41
+#: includes/class-post-type.php:42
+msgid "Add FAQ entry"
+msgstr "Dodaj wpis FAQ"
+
+#: includes/class-post-type.php:43
+msgid "Edit FAQ entry"
+msgstr "Edytuj wpis FAQ"
+
+#: includes/class-post-type.php:44
+msgid "New FAQ entry"
+msgstr "Nowy wpis FAQ"
+
+#: includes/class-post-type.php:45
+msgid "Search FAQ entries"
+msgstr "Szukaj wpisów FAQ"
+
+#: includes/class-post-type.php:46
+msgid "No FAQ entries found."
+msgstr "Nie znaleziono wpisów FAQ."
+
+#: includes/class-post-type.php:47
+msgid "No FAQ entries found in Trash."
+msgstr "Nie znaleziono wpisów FAQ w koszu."
+
+#: includes/class-post-type.php:84
+msgid "Enter the question"
+msgstr "Wpisz pytanie"
+
+#: includes/class-product-tab.php:30
+#: includes/class-settings.php:65
+msgid "FAQ"
+msgstr "FAQ"
+
+#: includes/class-settings.php:56
+msgid "Add questions and answers under WooCommerce > Product FAQs. To list them on any page, use the [megv_faq] shortcode."
+msgstr "Dodaj pytania i odpowiedzi w menu WooCommerce > FAQ produktów. Aby wyświetlić je na dowolnej stronie, użyj shortcode [megv_faq]."
+
+#: includes/class-settings.php:60
+msgid "Tab title"
+msgstr "Tytuł zakładki"
+
+#: includes/class-settings.php:61
+msgid "Leave empty to use \"FAQ\"."
+msgstr "Pozostaw puste, aby użyć \"FAQ\"."
+
+#: includes/class-settings.php:68
+msgid "Tab priority"
+msgstr "Priorytet zakładki"
+
+#: includes/class-settings.php:69
+msgid "Lower numbers come first. WooCommerce uses 10 for Description, 20 for Additional information and 30 for Reviews."
+msgstr "Niższe numery pojawiają się wcześniej. WooCommerce używa 10 dla Opisu, 20 dla Informacji dodatkowych i 30 dla Recenzji."
+
+#: includes/class-settings.php:79
+msgid "First question"
+msgstr "Pierwsze pytanie"
+
+#: includes/class-settings.php:80
+msgid "Show the first answer open"
+msgstr "Pokaż pierwszą odpowiedź rozwiniętą"
+
+#: includes/class-settings.php:86
+msgid "Structured data"
+msgstr "Dane strukturalne"
+
+#: includes/class-settings.php:87
+msgid "Output FAQPage JSON-LD for the listed questions"
+msgstr "Generuj JSON-LD FAQPage dla wyświetlanych pytań"
+
+#: includes/class-settings.php:93
+msgid "Uninstall"
+msgstr "Odinstaluj"
+
+#: includes/class-settings.php:94
+msgid "Delete all FAQ entries when the plugin is deleted"
+msgstr "Usuń wszystkie wpisy FAQ po usunięciu wtyczki"
+
+#: includes/class-settings.php:118
+msgid "Settings"
+msgstr "Ustawienia"
+
