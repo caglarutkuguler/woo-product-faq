@@ -67,6 +67,15 @@ No. Entries are written by users who can manage WooCommerce.
 
 They stay in the database unless you turn on "Delete all FAQ entries when the plugin is deleted". The plugin's settings are removed either way.
 
+== Screenshots ==
+
+1. The FAQ tab on a product page.
+2. FAQ entries under WooCommerce > Product FAQs.
+3. An entry shown on selected products.
+4. An entry shown on selected product categories.
+5. Settings under WooCommerce > Settings > Products > Product FAQ.
+6. Entries listed on a page with the [megv_faq] shortcode.
+
 == Changelog ==
 
 = 1.0.0 =

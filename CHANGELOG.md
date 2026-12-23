@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- readme.txt: Screenshots section for the WordPress.org page.
+
 ## 1.0.0 — 2026-12-23
 
 - FAQ entries as a post type under the WooCommerce menu, shown on all products, selected products or selected product categories.
